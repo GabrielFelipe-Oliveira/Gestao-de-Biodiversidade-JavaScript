@@ -1,5 +1,7 @@
 # BioConserva — Gestão de Biodiversidade e Espécies Ameaçadas
 
+Navegue - https://biodiversidade-app.onrender.com
+
 Aplicação web acadêmica para explorar espécies, níveis de risco, ameaças documentadas, ocorrências geográficas, estatísticas populacionais e referências científicas.
 
 ## Funcionalidades
